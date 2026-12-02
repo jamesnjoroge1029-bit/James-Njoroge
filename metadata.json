@@ -1,0 +1,8 @@
+{
+  "name": "Sparksource Cyber Cafe",
+  "description": "Fast online cyber services (printing, photocopying, scanning, eCitizen, KRA) at KSh 200, plus affordable web design, graphic design, software, mobile app, game development, and ICT programming classes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
